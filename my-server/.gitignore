@@ -1,5 +1,5 @@
    # A specific file
-   .env
+   my-server/.env
    .DS_Store
       # A whole folder (trailing slash)
    node_modules/
