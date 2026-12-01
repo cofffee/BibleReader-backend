@@ -2,8 +2,10 @@
    my-server/.env
    .DS_Store
       # A whole folder (trailing slash)
-   node_modules/
+   my-server/node_modules/
+   my-server/tts-cache/
    #dist/
+
 
    # All files with an extension
    #*.log
